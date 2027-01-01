@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personalized-metabolic-avatar"
+version = "1.0.0"
+description = "Short-term body-weight forecasting from daily self-monitoring (GRU, LSTM, Transformer)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["tensorflow>=2.16", "numpy<2.5", "pandas>=2.0", "scikit-learn>=1.3", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["pma"]

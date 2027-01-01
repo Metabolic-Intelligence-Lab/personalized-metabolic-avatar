@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the articles below."
+title: "Personalized Metabolic Avatar"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - name: "Metabolic Intelligence Lab"
+    website: "https://www.metabolicintelligence.org"
+preferred-citation:
+  type: article
+  title: "Personalized Metabolic Avatar: A Data Driven Model of Metabolism for Weight Variation Forecasting and Diet Plan Evaluation"
+  authors:
+    - {family-names: Abeltino, given-names: Alessio}
+    - {family-names: Bianchetti, given-names: Giada}
+    - {family-names: Serantoni, given-names: Cassandra}
+    - {family-names: Ardito, given-names: Cosimo Federico}
+    - {family-names: Malta, given-names: Daniele}
+    - {family-names: De Spirito, given-names: Marco}
+    - {family-names: Maulucci, given-names: Giuseppe}
+  journal: Nutrients
+  volume: 14
+  issue: 17
+  start: 3520
+  year: 2022
+  doi: 10.3390/nu14173520
+references:
+  - type: article
+    title: "Putting the Personalized Metabolic Avatar into Production: A Comparison between Deep-Learning and Statistical Models for Weight Prediction"
+    authors:
+      - {family-names: Abeltino, given-names: Alessio}
+      - {family-names: Bianchetti, given-names: Giada}
+      - {family-names: Serantoni, given-names: Cassandra}
+      - {family-names: Riente, given-names: Alessia}
+      - {family-names: De Spirito, given-names: Marco}
+      - {family-names: Maulucci, given-names: Giuseppe}
+    journal: Nutrients
+    volume: 15
+    issue: 5
+    start: 1199
+    year: 2023
+    doi: 10.3390/nu15051199
