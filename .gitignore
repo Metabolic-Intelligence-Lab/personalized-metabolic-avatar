@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# personal data and trained avatars must never be committed
+*.xlsx
+*.csv
+*.h5
+*.joblib
